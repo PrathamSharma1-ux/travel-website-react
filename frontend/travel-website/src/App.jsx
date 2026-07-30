@@ -22,7 +22,7 @@ function App(){
   useEffect(()=>{
       const timer= setTimeout(() => {
         setLoading(false) // runs after 3 secs means it will became false after that
-      }, 100);
+      }, 3000);
       // it will clear the timeout as it is in useEffect and se Effect clears something before mounts anything again that is written on top of it 
       return ()=>{clearTimeout(timer)}
   },[])

@@ -5,7 +5,7 @@ import Whyus from "./Whyus";
 import BudgetCompare from "../components/BudgetFilter";
 import { useState } from "react";
 import BudgetFilter from "../components/BudgetFilter";
-import Footer from "./Footer";
+
 
 export default function Home(){
   // state for buudget written inside the budgetfile.jsx
@@ -18,7 +18,7 @@ const[place,setPlace]=useState('')
      <Packages></Packages>
      <BudgetFilter budget={budget} setBudget={setBudget} place={place} setPlace={setPlace}></BudgetFilter>
      <Whyus></Whyus>
-     <Footer></Footer>
+     {/* <Footer></Footer> */}
      
     </>
   ) 
